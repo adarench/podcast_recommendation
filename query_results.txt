@@ -1,0 +1,251 @@
+Running podcast recommendation queries...
+
+✓ Database connection established
+
+
+================================================================================
+Q1: Five most similar segments to segment '267:476'
+================================================================================
+
+Result 1:
+  podcast_name: Podcast: Ryan Graves: UFOs, Fighter Jets, and Aliens | Lex Fridman Podcast #308
+  segment_id: 113:2792
+  segment_text:  encounters, human beings, if we were to meet another alien
+  start_time: 6725.62
+  end_time: 6729.86
+  distance: 0.648345
+
+Result 2:
+  podcast_name: Podcast: Richard Dawkins: Evolution, Intelligence, Simulation, and Memes | Lex Fridman Podcast #87
+  segment_id: 268:1019
+  segment_text:  Suppose we did meet an alien from outer space
+  start_time: 2900.04
+  end_time: 2903.08
+  distance: 0.655811
+
+Result 3:
+  podcast_name: Podcast: Jeffrey Shainline: Neuromorphic Computing and Optoelectronic Intelligence | Lex Fridman Podcast #225
+  segment_id: 305:3600
+  segment_text:  but if we think of alien civilizations out there
+  start_time: 9479.96
+  end_time: 9484.04
+  distance: 0.659543
+
+Result 4:
+  podcast_name: Podcast: Michio Kaku: Future of Humans, Aliens, Space Travel & Physics | Lex Fridman Podcast #45
+  segment_id: 18:464
+  segment_text:  So I think when we meet alien life from outer space,
+  start_time: 1316.86
+  end_time: 1319.58
+  distance: 0.666203
+
+Result 5:
+  podcast_name: Podcast: Alien Debate: Sara Walker and Lee Cronin | Lex Fridman Podcast #279
+  segment_id: 71:989
+  segment_text:  because if aliens come to us
+  start_time: 2342.34
+  end_time: 2343.62
+  distance: 0.674294
+
+
+================================================================================
+Q2: Five most dissimilar segments to segment '267:476'
+================================================================================
+
+Result 1:
+  podcast_name: Podcast: Jason Calacanis: Startups, Angel Investing, Capitalism, and Friendship | Lex Fridman Podcast #161
+  segment_id: 119:218
+  segment_text:  a 73 Mustang Grande in gold?
+  start_time: 519.96
+  end_time: 523.8
+  distance: 1.615769
+
+Result 2:
+  podcast_name: Podcast: Rana el Kaliouby: Emotion AI, Social Robots, and Self-Driving Cars | Lex Fridman Podcast #322
+  segment_id: 133:2006
+  segment_text:  for 94 car models.
+  start_time: 5818.62
+  end_time: 5820.82
+  distance: 1.586336
+
+Result 3:
+  podcast_name: Podcast: Travis Stevens: Judo, Olympics, and Mental Toughness | Lex Fridman Podcast #223
+  segment_id: 283:1488
+  segment_text:  when I called down to get the sauna.
+  start_time: 3709.34
+  end_time: 3711.1
+  distance: 1.572553
+
+Result 4:
+  podcast_name: Podcast: Jeremy Howard: fast.ai Deep Learning Courses and Research | Lex Fridman Podcast #35
+  segment_id: 241:1436
+  segment_text:  which has all the courses pre-installed.
+  start_time: 4068.9
+  end_time: 4071.14
+  distance: 1.566332
+
+Result 5:
+  podcast_name: Podcast: Joscha Bach: Nature of Reality, Dreams, and Consciousness | Lex Fridman Podcast #212
+  segment_id: 307:3933
+  segment_text:  and very few are first class and some are budget.
+  start_time: 10648.64
+  end_time: 10650.96
+  distance: 1.561634
+
+
+================================================================================
+Q3: Five most similar segments to segment '48:511'
+================================================================================
+
+Result 1:
+  podcast_name: Podcast: Andrew Huberman: Neuroscience of Optimal Performance | Lex Fridman Podcast #139
+  segment_id: 155:648
+  segment_text:  Is there something interesting to you or fundamental to you about the circuitry of the brain
+  start_time: 3798.48
+  end_time: 3805.84
+  distance: 0.652300
+
+Result 2:
+  podcast_name: Podcast: Cal Newport: Deep Work, Focus, Productivity, Email, and Social Media | Lex Fridman Podcast #166
+  segment_id: 61:3707
+  segment_text:  of what we might discover about neural networks?
+  start_time: 8498.02
+  end_time: 8500.1
+  distance: 0.712105
+
+Result 3:
+  podcast_name: Podcast: Matt Botvinick: Neuroscience, Psychology, and AI at DeepMind | Lex Fridman Podcast #106
+  segment_id: 48:512
+  segment_text:  And our brain is there. There's some there's quite a few differences. Are some of them to you either interesting or perhaps profound in terms of in terms of the gap we might want to try to close in trying to create a human level intelligence.
+  start_time: 1846.84
+  end_time: 1865.84
+  distance: 0.719560
+
+Result 4:
+  podcast_name: Podcast: Yann LeCun: Dark Matter of Intelligence and Self-Supervised Learning | Lex Fridman Podcast #258
+  segment_id: 276:2642
+  segment_text:  Have these, I mean, small pockets of beautiful complexity. Does that, do cellular automata, do these kinds of emergence and complex systems give you some intuition or guide your understanding of machine learning systems and neural networks and so on?
+  start_time: 8628.16
+  end_time: 8646.16
+  distance: 0.735722
+
+Result 5:
+  podcast_name: Podcast: Stephen Wolfram: Fundamental Theory of Physics, Life, and the Universe | Lex Fridman Podcast #124
+  segment_id: 2:152
+  segment_text:  So is there something like that with physics where so deep learning neural networks have been around for a long time?
+  start_time: 610.86
+  end_time: 618.86
+  distance: 0.736697
+
+
+================================================================================
+Q4: Five most similar segments to segment '51:56'
+================================================================================
+
+Result 1:
+  podcast_name: Podcast: George Hotz: Hacking the Simulation & Learning to Drive with Neural Nets | Lex Fridman Podcast #132
+  segment_id: 308:144
+  segment_text:  I mean, we don't understand dark energy, right?
+  start_time: 500.44
+  end_time: 502.6
+  distance: 0.668197
+
+Result 2:
+  podcast_name: Podcast: Lex Fridman: Ask Me Anything - AMA January 2021 | Lex Fridman Podcast
+  segment_id: 243:273
+  segment_text:  Like, what's up with this dark matter and dark energy stuff?
+  start_time: 946.22
+  end_time: 950.12
+  distance: 0.735551
+
+Result 3:
+  podcast_name: Podcast: Katherine de Kleer: Planets, Moons, Asteroids & Life in Our Solar System | Lex Fridman Podcast #184
+  segment_id: 196:685
+  segment_text:  being like, what the hell is dark matter and dark energy?
+  start_time: 2591.72
+  end_time: 2595.96
+  distance: 0.763114
+
+Result 4:
+  podcast_name: Podcast: Alex Filippenko: Supernovae, Dark Energy, Aliens & the Expanding Universe | Lex Fridman Podcast #137
+  segment_id: 51:36
+  segment_text:  Do we have any understanding of what the heck that thing is?
+  start_time: 216.0
+  end_time: 219.0
+  distance: 0.792202
+
+Result 5:
+  podcast_name: Podcast: Leonard Susskind: Quantum Mechanics, String Theory and Black Holes | Lex Fridman Podcast #41
+  segment_id: 122:831
+  segment_text:  That is a big question in physics right now.
+  start_time: 2374.9
+  end_time: 2377.62
+  distance: 0.802270
+
+
+================================================================================
+Q5: Five most similar episodes to each segment
+================================================================================
+
+
+Segment '267:476':
+----------------------------------------
+  1. Podcast: Sara Walker: The Origin of Life on Earth and Alien Worlds | Lex Fridman Podcast #198
+     Distance: 0.782898
+  2. Podcast: Martin Rees: Black Holes, Alien Life, Dark Matter, and the Big Bang | Lex Fridman Podcast #305
+     Distance: 0.787950
+  3. Podcast: Max Tegmark: Life 3.0 | Lex Fridman Podcast #1
+     Distance: 0.788690
+  4. Podcast: Sean Carroll: The Nature of the Universe, Life, and Intelligence | Lex Fridman Podcast #26
+     Distance: 0.789065
+  5. Podcast: Nick Bostrom: Simulation and Superintelligence | Lex Fridman Podcast #83
+     Distance: 0.791121
+
+Segment '48:511':
+----------------------------------------
+  1. Podcast: Christof Koch: Consciousness | Lex Fridman Podcast #2
+     Distance: 0.753780
+  2. Podcast: Dileep George: Brain-Inspired AI | Lex Fridman Podcast #115
+     Distance: 0.760515
+  3. Podcast: Tomaso Poggio: Brains, Minds, and Machines | Lex Fridman Podcast #13
+     Distance: 0.761555
+  4. Podcast: Elon Musk: Neuralink, AI, Autopilot, and the Pale Blue Dot | Lex Fridman Podcast #49
+     Distance: 0.776152
+  5. Podcast: Philip Goff: Consciousness, Panpsychism, and the Philosophy of Mind | Lex Fridman Podcast #261
+     Distance: 0.787206
+
+Segment '51:56':
+----------------------------------------
+  1. Podcast: Sean Carroll: Quantum Mechanics and the Many-Worlds Interpretation | Lex Fridman Podcast #47
+     Distance: 0.776714
+  2. Podcast: Stephen Wolfram: Fundamental Theory of Physics, Life, and the Universe | Lex Fridman Podcast #124
+     Distance: 0.808071
+  3. Podcast: Donald Hoffman: Reality is an Illusion - How Evolution Hid the Truth | Lex Fridman Podcast #293
+     Distance: 0.816583
+  4. Podcast: Cumrun Vafa: String Theory | Lex Fridman Podcast #204
+     Distance: 0.817347
+  5. Podcast: Avi Loeb: Aliens, Black Holes, and the Mystery of the Oumuamua | Lex Fridman Podcast #154
+     Distance: 0.825452
+
+================================================================================
+Q6: Five most similar episodes to episode 'VeH7qKZr0WI'
+(Balaji Srinivasan: How to Fix Government, Twitter, Science, and the FDA)
+================================================================================
+
+1. Podcast: Tyler Cowen: Economic Growth & the Fight Against Conformity & Mediocrity | Lex Fridman Podcast #174
+   Distance: 0.119501
+
+2. Podcast: Eric Weinstein: Difficult Conversations, Freedom of Speech, and Physics | Lex Fridman Podcast #163
+   Distance: 0.125714
+
+3. Podcast: Michael Malice and Yaron Brook: Ayn Rand, Human Nature, and Anarchy | Lex Fridman Podcast #178
+   Distance: 0.128427
+
+4. Podcast: Steve Keen: Marxism, Capitalism, and Economics | Lex Fridman Podcast #303
+   Distance: 0.129163
+
+5. Podcast: Michael Malice: The White Pill, Freedom, Hope, and Happiness Amidst Chaos | Lex Fridman Podcast #150
+   Distance: 0.130409
+
+
+✓ All queries completed successfully!
